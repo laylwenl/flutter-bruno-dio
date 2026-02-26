@@ -25,19 +25,6 @@
 - 🏗️ **MVVM 架构** - 清晰的分层设计
 - 📦 **完整示例** - 登录页面和首页展示
 
-## 📸 预览
-
-<table>
-  <tr>
-    <td><img src="screenshots/login.png" alt="登录页面" width="300"/></td>
-    <td><img src="screenshots/home.png" alt="首页" width="300"/></td>
-  </tr>
-  <tr>
-    <td align="center">登录页面</td>
-    <td align="center">首页</td>
-  </tr>
-</table>
-
 ## 🚀 快速开始
 
 ```bash
